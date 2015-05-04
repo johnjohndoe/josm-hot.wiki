@@ -1,5 +1,11 @@
 # Nepal Erdbeben / HOT / Anleitung für JOSM
 
+Ich habe mich ein wenig bei [HOT](http://tasks.hotosm.org) nützlich gemacht.
+Leider bin ich zu unerfahren, um mit JOSM zu arbeiten. Ich denke mal, dass einige Arbeiten dort besser funktionieren.  
+Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielsweise würde ich gerne nur die [spontane Zeltplätze](http://tasks.hotosm.org/project/1008) einblenden, um diese zu kontrollieren und ggf. zu ergänzen. Leider komme ich hier schon nicht weiter.
+
+Deshalb fange ich hier mal mit einer Anleitung an:
+
 ## Schritt 1: Die Adresse zum Satelliten-Layer
 
 Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angegeben ist, kopiere diese ...
