@@ -11,7 +11,7 @@ http://tasks.hotosm.org/
 
 ## Schritt 2: Dort eine Task anklicken, z.B. Task #1024 Informal Camps Gorkha 
 
-![](https://wiki.openstreetmap.org/wiki/File:Task1024-01a.jpg)
+![Aufgabenbeschreibung](https://wiki.openstreetmap.org/wiki/File:Task1024-01a.jpg)
 
 Dort auf den Reiter "Anweisungen" klicken.
 
