@@ -4,7 +4,14 @@ Ich habe mich ein wenig bei [HOT](http://tasks.hotosm.org) nützlich gemacht.
 Leider bin ich zu unerfahren, um mit JOSM zu arbeiten. Ich denke mal, dass einige Arbeiten dort besser funktionieren.  
 Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielsweise würde ich gerne nur die [spontane Zeltplätze](http://tasks.hotosm.org/project/1008) einblenden, um diese zu kontrollieren und ggf. zu ergänzen. Leider komme ich hier schon nicht weiter.
 
-Deshalb fange ich hier mal mit einer Anleitung an:
+Deshalb fange ich hier mal mit einer Anleitung an (mit Ergänzungen von Gomobu67):
+
+## Schritt 1: Eine Aufgabe finden, die im Krisengebiet vom HOT-Team benötigt wird:
+http://tasks.hotosm.org/
+
+## Schritt 2: Dort eine Task anklicken, z.B. Task #1024 Informal Camps Gorkha 
+
+![](https://wiki.openstreetmap.org/wiki/File:Task1024-01a.jpg)Dort auf den Reiter "Anweisungen" klicken.
 
 ## Schritt 1: Die Adresse zum Satelliten-Layer
 
@@ -14,7 +21,7 @@ Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angeg
 
 ## Schritt 2: Satelliten-Layer in JOSM
 
-In JOSM öffne das Menü Imagery / Imagery Preferences. Dort kannst du im unteren Teil eine tms-Adresse hinzufügen.
+In JOSM öffne den Reiter Imagery / Imagery Preferences (Hintergrundbild / Hintergrundbildeinstellungen). Dort kannst du im unteren Teil eine tms-Adresse hinzufügen, indem du rechts auf das Symbol +tms klickst.
 
 ![Satelliten-Layer in JOSM](http://s24.postimg.org/5ml68jaat/imagery.png)
 
