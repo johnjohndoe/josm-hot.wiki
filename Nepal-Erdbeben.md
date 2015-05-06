@@ -15,19 +15,19 @@ http://tasks.hotosm.org/
 
 Dort auf den Reiter "Anweisungen" klicken.
 
-## Schritt 1: Die Adresse zum Satelliten-Layer
+## Schritt 3: Die Adresse zum Satelliten-Layer
 
 Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angegeben ist, kopiere diese ...
 
 ![Satelliten-Layer](http://s23.postimg.org/r2vhrwfyz/hotosm.png)
 
-## Schritt 2: Satelliten-Layer in JOSM
+## Schritt 4: Satelliten-Layer in JOSM
 
 In JOSM öffne den Reiter Imagery / Imagery Preferences (Hintergrundbild / Hintergrundbildeinstellungen). Dort kannst du im unteren Teil eine tms-Adresse hinzufügen, indem du rechts auf das Symbol +tms klickst.
 
 ![Satelliten-Layer in JOSM](http://s24.postimg.org/5ml68jaat/imagery.png)
 
-## Schritt 3: Navigation nach Kathmandu, Nepal
+## Schritt 5: Navigation nach Kathmandu, Nepal
 
 Da der Satellitenausschnitt auf Kathmandu begrenzt ist, lade zusätzlich einen Layer mit globalen Daten, bspw. OpenStreetMap (Mapnik).
 Damit kannst du ins Zielgebiet navigieren.
