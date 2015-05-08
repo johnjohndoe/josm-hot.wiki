@@ -20,11 +20,6 @@ Dort auf den Reiter "Anweisungen" klicken. Falls in der Beschreibung der Aufgabe
 ![tms-Auswahl](http://s13.postimg.org/qxu30jrt3/Task1024_02.jpg)
 
 
-
-Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angegeben ist, kopiere diese ...
-
-![Satelliten-Layer](http://s23.postimg.org/r2vhrwfyz/hotosm.png)
-
 ## Schritt 4: Satelliten-Layer in JOSM
 
 In JOSM öffne den Reiter Imagery / Imagery Preferences (Hintergrundbild / Hintergrundbildeinstellungen). Dort kannst du im unteren Teil eine tms-Adresse hinzufügen, indem du rechts auf das Symbol +tms klickst.
