@@ -15,6 +15,8 @@ http://tasks.hotosm.org/
 
 Dort auf den Reiter "Anweisungen" klicken.
 
+![tms-Auswahl](http://s13.postimg.org/qxu30jrt3/Task1024_02.jpg)
+
 ## Schritt 3: Die Adresse zum Satelliten-Layer
 
 Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angegeben ist, kopiere diese ...
