@@ -28,15 +28,15 @@ In JOSM öffne den Reiter Imagery / Imagery Preferences (Hintergrundbild / Hinte
 
 ![Satelliten-Layer in JOSM](http://s24.postimg.org/5ml68jaat/imagery.png)
 
-In dem Popup, das sich öffnet, in die obere Zeile die URL der tms-Adresse hineinkopieren. Dort für x, y und Zoom KEINE Werte eintragen! 
+In dem Popup, das sich öffnet, in die obere Zeile die URL der tms-Adresse hineinkopieren. Dort für x, y und Zoom KEINE Werte eintragen!: 
 
 ![tmspopup01](http://s14.postimg.org/t4pgnshkx/Task1024_03.jpg)
 
-Dann die Eingabetaste drücken. Nun springt die eingegebene tms-URL automatisch in die Zeile 3. Falls das nicht der Fall ist, lief etwas falsch. In Zeile 4 dem neuen Satelliten-Hintergrundbild noch einen selbst ausgedachten Namen (hier "Nordnepal) verpassen und auf OK klicken.
+Dann die Eingabetaste drücken. Nun springt die eingegebene tms-URL automatisch in die Zeile 3. Falls das nicht der Fall ist, lief etwas falsch. In Zeile 4 dem neuen Satelliten-Hintergrundbild noch einen selbst ausgedachten Namen (hier "Nordnepal") verpassen und auf OK klicken:
 
 ![tmspopup02](http://s21.postimg.org/tqptcuqxz/Task1024_04.jpg)
 
-Nun siehst du am unteren Rand den neuen tms-Eintrag Nordnepal und klickst unten auf OK.
+Nun siehst du am unteren Rand den neuen tms-Eintrag Nordnepal und klickst unten auf OK:
 
 ![tmsclose](http://s9.postimg.org/m31l23wtr/Task1024_05.jpg)
 
