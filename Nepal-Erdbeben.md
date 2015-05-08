@@ -44,9 +44,9 @@ Nun siehst du am unteren Rand den neuen tms-Eintrag Nordnepal und klickst unten 
 
 Markiere in JOSM das Zielgebiet, welches du bearbeiten möchtest und klicke auf den Button "Daten herunterladen":
 
-http://s8.postimg.org/43tewwhsl/Task1024_06.jpg
+![Ziel](http://s8.postimg.org/43tewwhsl/Task1024_06.jpg)
 
-Jetzt siehst du die bereits vorhandenen OSM Rohdaten. Nun holst Du das vorhin adressierte Hintergrundbild hinzu, indem du oben auf den Reiter "Hintergrundbild" und dann auf den Eintrag Nordnepal klickst:
+Jetzt siehst du die bereits vorhandenen OSM Rohdaten in dem ausgewählten Gebiet. Nun holst Du das vorhin adressierte Hintergrundbild hinzu, indem du oben auf den Reiter "Hintergrundbild" und dann auf den Eintrag "Nordnepal" klickst:
 
 ![HGrund01](http://s21.postimg.org/nkfmxzz6v/Task1024_07.jpg)
 
@@ -63,11 +63,12 @@ Das sieht dann derzeit z.B. für Nepal so aus:
 
 Aus der Tabelle kannst du nun die tatsächlich benötigte tsm-Adresse kopieren und wie oben beschrieben in JOSM als neues Hintergrundbild einpflegen.
 
-Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt. Diesen Pfad könntest du also mit JOSM Mitteln vervollständigen und damit den OSM-Kartenabschnitt für Nepal updaten. Ehe du solche Änderungen auf der OSM Karte durchführst, bitte unbedingt erst Schritt 6 erledigen: 
+Wegen der Wolken ist ein Teil des Gebiets leider nicht bearbeitbar. 
+Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt. Diesen Pfad könntest du also mit JOSM Mitteln vervollständigen und damit diesen OSM-Kartenabschnitt für Nepal updaten. Ehe du solche Änderungen auf der OSM Karte durchführst, aber bitte unbedingt erst Schritt 6 erledigen: 
 
 ## Schritt 6: Reservieren des Aufgabengebiets für die exklusive Bearbeitung durch dich
 
-Auf der rechten Seite der Anweisungen für die Task #1024 siehst du das Gebiet, für das deine Tätigkeit benötigt wird. Das Gebiet ist in lauter Planquadrate aufgeteilt. Grüne Quadrate wurden bereits bearbeitet und geprüft. Orange Quadrate wurden bereits bearbeitet aber noch nicht geprüft. Graue Quadrate mit einem orangen rand werden gerade von jemandem bearbeitet (hier im Beispiel gibt es die nicht). Graue Quadrate mit grauem Rand können von dir bearbeitet werden. Klicke eines davon an um es für die Bearbeitung durch dich zu sperren.
+Auf der rechten Seite der Anweisungen für die Task #1024 siehst du das Gebiet, für das deine Tätigkeit erbeten wird. Das Gebiet ist in lauter Planquadrate aufgeteilt. Grüne Quadrate wurden bereits bearbeitet und geprüft. Orange Quadrate wurden bereits bearbeitet aber noch nicht geprüft. Graue Quadrate mit einem orangen Rand werden gerade von jemandem bearbeitet (hier im Beispiel gibt es die nicht). Graue Quadrate mit grauem Rand können von dir bearbeitet werden. Klicke eines davon an, um es für die Bearbeitung durch dich zu sperren:
 
 ![Planquadrat01](http://s16.postimg.org/mp46ymxx1/Task1024_10.jpg)
 
