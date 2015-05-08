@@ -95,7 +95,7 @@ Das sieht dann derzeit z.B. für Nepal so aus:
 Aus der Tabelle kannst du nun die tatsächlich benötigte tsm-Adresse kopieren und wie oben beschrieben in JOSM als neues Hintergrundbild einpflegen.
 
 Wegen der Wolken ist ein Teil des Gebiets leider nicht bearbeitbar. 
-Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt (weißer Pfeil). Diesen Pfad könntest du also mit JOSM Mitteln vervollständigen und damit diesen OSM-Kartenabschnitt für Nepal updaten. 
+Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt (weißer Pfeil). Diesen auf dem Satellitenbild ganz schlecht sichtbaren Pfad könntest du also mit JOSM Mitteln vervollständigen und damit diesen OSM-Kartenabschnitt für Nepal updaten. 
 
 ![Pfad](http://s15.postimg.org/xhv7hb9d7/Task1024_17.jpg)
 
