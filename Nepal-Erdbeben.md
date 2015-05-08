@@ -35,7 +35,7 @@ Dann in dem Popup-Fenster die URL des Bildes und einen beschreibenden Text einge
 
 # ## Nun zu den OSM-Aufgaben im Katastropengebiet:
 
-## Vorbemerkung für das Bearbeiten von OSM-Karten im Katastropengebiet:
+## Vorbemerkung (von Gomobu67) für das Bearbeiten von OSM-Karten im Katastropengebiet:
 
 Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich!
 
