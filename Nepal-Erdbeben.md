@@ -1,21 +1,21 @@
 # Nepal Erdbeben / HOT / Anleitung für JOSM
 
-Ich habe mich ein wenig bei [HOT](http://tasks.hotosm.org) nützlich gemacht.
+Ich (johnjohndoe) habe mich ein wenig bei [HOT](http://tasks.hotosm.org) nützlich gemacht.
 Leider bin ich zu unerfahren, um mit JOSM zu arbeiten. Ich denke mal, dass einige Arbeiten dort besser funktionieren.  
 Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielsweise würde ich gerne nur die [spontane Zeltplätze](http://tasks.hotosm.org/project/1008) einblenden, um diese zu kontrollieren und ggf. zu ergänzen. Leider komme ich hier schon nicht weiter.
 
 Deshalb fange ich hier mal mit einer Anleitung an (mit Ergänzungen von Gomobu67):
 
-### Vorbemerkung für das Editieren dieses Dokuments:
+### Vorbemerkung für das Editieren dieses Dokuments (von Gomobu67):
 
-Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich. Um hier in das GitHub Dokument Bilder einfügen zu können, muss deren URL bekannt sein. Um eine solche URL zu erzeugen, kann man sein Bild (jpg.) vom PC z.B. auf diese Webseite laden:
+Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich! Um hier in das GitHub Dokument Bilder einfügen zu können, muss deren URL bekannt sein. Um eine solche URL zu erzeugen, kann man sein Bild (jpg.) vom PC z.B. auf diese Webseite laden:
 ![postimage](http://postimage.org/)
 Dort auf "Neues Bild hochladen" klicken.
 Das sieht dann so aus:
 
 http://s14.postimg.org/7kk7zda0x/Task1024_12.jpg
 
-Jetzt das Bild auf dem PC auswählen und hoch laden. Dann auf "Bild speichern" klicken.
+Jetzt das Bild auf dem PC auswählen und nach Postimage hoch laden. Dazu auf "Bild speichern" klicken.
 
 Nun erscheint eine Tabelle mit verschiedenen URLs. Dort die URL kopieren, die in dem Feld "Direkter Link" angezeigt wird. Dann im Editor von GitHub oben auf den Image Button klicken:
 
