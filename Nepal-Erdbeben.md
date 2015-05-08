@@ -6,7 +6,9 @@ Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielswe
 
 Deshalb fange ich hier mal mit einer Anleitung an (mit Ergänzungen von Gomobu67):
 
-## Schritt 1: Eine Aufgabe finden, die im Krisengebiet vom HOT-Team benötigt wird:
+Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich:
+
+## Schritt 1: Eine Aufgabe finden, deren Bearbeitung im Krisengebiet vom HOT-Team angefordert wurde:
 http://tasks.hotosm.org/
 
 ## Schritt 2: Dort eine Task anklicken, z.B. Task #1024 Informal Camps Gorkha 
@@ -26,16 +28,55 @@ In JOSM öffne den Reiter Imagery / Imagery Preferences (Hintergrundbild / Hinte
 
 ![Satelliten-Layer in JOSM](http://s24.postimg.org/5ml68jaat/imagery.png)
 
-## Schritt 5: Navigation nach Kathmandu, Nepal
+In dem Popup, das sich öffnet, in die obere Zeile die URL der tms-Adresse hineinkopieren. Dort für x, y und Zoom KEINE Werte eintragen! 
 
-Da der Satellitenausschnitt auf Kathmandu begrenzt ist, lade zusätzlich einen Layer mit globalen Daten, bspw. OpenStreetMap (Mapnik).
-Damit kannst du ins Zielgebiet navigieren.
+![tmspopup01](http://s14.postimg.org/t4pgnshkx/Task1024_03.jpg)
 
-Im Screenshot habe ich den Layer für Kathmandu absichtlich transparent geschaltet, damit der darunter liegenden OpenStreetMap (Mapnik) Layer durchscheint.
-Das soll nur an dieser Stelle nützlich sein ...
+Dann die Eingabetaste drücken. Nun springt die eingegebene tms-URL automatisch in die Zeile 3. Falls das nicht der Fall ist, lief etwas falsch. In Zeile 4 dem neuen Satelliten-Hintergrundbild noch einen selbst ausgedachten Namen (hier "Nordnepal) verpassen und auf OK klicken.
 
-![Navigation nach Kathmandu](http://s24.postimg.org/400k11nmt/layer.png)
+![tmspopup02](http://s21.postimg.org/tqptcuqxz/Task1024_04.jpg)
 
-## Schritt 4: Laden bestimmter OSM-Objekte
+Nun siehst du am unteren Rand den neuen tms-Eintrag Nordnepal und klickst unten auf OK.
+
+![tmsclose](http://s9.postimg.org/m31l23wtr/Task1024_05.jpg)
+
+## Schritt 5: Navigation in das Zielgebiet in Nepal
+
+Markiere in JOSM das Zielgebiet, welches du bearbeiten möchtest und klicke auf den Button "Daten herunterladen":
+
+http://s8.postimg.org/43tewwhsl/Task1024_06.jpg
+
+Jetzt siehst du die bereits vorhandenen OSM Rohdaten. Nun holst Du das vorhin adressierte Hintergrundbild hinzu, indem du oben auf den Reiter "Hintergrundbild" und dann auf den Eintrag Nordnepal klickst:
+
+![HGrund01](http://s21.postimg.org/nkfmxzz6v/Task1024_07.jpg)
+
+Nun erscheint das Satelliten-Image als Overlay zu den vorhandenen OSM-Daten:
+
+![Wolken01](http://s2.postimg.org/ys0vvhu6x/Task1024_08.jpg)
+
+Falls das nicht der Fall ist, ist der verwendete tms-Eintrag für das Gebiet, das du bearbeiten möchtest, nicht geeignet. Dann kannst du dir hier ein geeignetes Satelliten-Hintergrundbild auswählen: 
+[CRT-Tabelle](https://wiki.openstreetmap.org/wiki/Nepal_imagery_hosted_by_Google_Crisis_Response)
+
+Das sieht dann derzeit z.B. für Nepal so aus: 
+
+![tsm-Tabelle](http://s29.postimg.org/rjsscot2v/Task_1024_09.jpg)
+
+Aus der Tabelle kannst du nun die tatsächlich benötigte tsm-Adresse kopieren und wie oben beschrieben in JOSM als neues Hintergrundbild einpflegen.
+
+Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt. Diesen Pfad könntest du also mit JOSM Mitteln vervollständigen und damit den OSM-Kartenabschnitt für Nepal updaten. Ehe du solche Änderungen auf der OSM Karte durchführst, bitte unbedingt erst Schritt 6 erledigen: 
+
+## Schritt 6: Reservieren des Aufgabengebiets für die exklusive Bearbeitung durch dich
+
+Auf der rechten Seite der Anweisungen für die Task #1024 siehst du das Gebiet, für das deine Tätigkeit benötigt wird. Das Gebiet ist in lauter Planquadrate aufgeteilt. Grüne Quadrate wurden bereits bearbeitet und geprüft. Orange Quadrate wurden bereits bearbeitet aber noch nicht geprüft. Graue Quadrate mit einem orangen rand werden gerade von jemandem bearbeitet (hier im Beispiel gibt es die nicht). Graue Quadrate mit grauem Rand können von dir bearbeitet werden. Klicke eines davon an um es für die Bearbeitung durch dich zu sperren.
+
+![Planquadrat01](http://s16.postimg.org/mp46ymxx1/Task1024_10.jpg)
+
+Nun wird der Reiter "Mitmachen" blau und links siehst du die Historie der Personen, die bereits schon an diesem Planquadrat gearbeitet haben. Diese Unteraufgabe der Aufgabe #1024 hat die Nummer #109. Wenn du nun auf den grünen Button "Mit dem Mappen beginnen" klickst, wird das Planquadrat 109 für dich gesperrt. Bitte nach dem Bearbeiten der Aufgabe wieder entsperren, damit auch andere dort mit helfen können. 
+ 
+![Untertask109](http://s12.postimg.org/czu6t9o7x/Task1024_11.jpg)
+
+## Schritt 7: Laden bestimmter OSM-Objekte
 
 bspw. idp:camp_site=spontaneous_camp
+
+Hier müsste ein Kundiger weiter schreiben. 
