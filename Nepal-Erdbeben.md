@@ -13,11 +13,13 @@ http://tasks.hotosm.org/
 
 ![Aufgabe](http://s24.postimg.org/biwlzuanp/Task1024_01.jpg)
 
+## Schritt 3: Die Adresse zum Satelliten-Layer
+
 Dort auf den Reiter "Anweisungen" klicken. Falls in der Beschreibung der Aufgabe eine tms-Adresse angegeben ist für ein Satellitenbild-Overlay, dann unter JOSM (NICHT unter ID-Editor) eine tms-URL auswählen und kopieren (dabei NICHT das Wort "tms" mit kopieren).
 
 ![tms-Auswahl](http://s13.postimg.org/qxu30jrt3/Task1024_02.jpg)
 
-## Schritt 3: Die Adresse zum Satelliten-Layer
+
 
 Wenn in der Beschreibung der Aufgabe eine tms-Adresse für einen TileLayer angegeben ist, kopiere diese ...
 
