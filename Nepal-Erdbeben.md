@@ -6,7 +6,26 @@ Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielswe
 
 Deshalb fange ich hier mal mit einer Anleitung an (mit Ergänzungen von Gomobu67):
 
-Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich:
+### Vorbemerkung für das Editieren dieses Dokuments:
+
+Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich. Um hier in das GitHub Dokument Bilder einfügen zu können, muss deren URL bekannt sein. Um eine solche URL zu erzeugen, kann man sein Bild (jpg.) vom PC z.B. auf diese Webseite laden:
+![postimage](http://postimage.org/)
+Dort auf "Neues Bild hochladen" klicken.
+Das sieht dann so aus:
+
+http://s14.postimg.org/7kk7zda0x/Task1024_12.jpg
+
+Jetzt das Bild auf dem PC auswählen und hoch laden. Dann auf "Bild speichern" klicken.
+
+Nun erscheint eine Tabelle mit verschiedenen URLs. Dort die URL kopieren, die in dem Feld "Direkter Link" angezeigt wird. Dann im Editor von GitHub oben auf den Image Button klicken:
+
+![Beispiel](http://s30.postimg.org/l6q64xpnl/Task1024_14.jpg)
+
+Dann in dem Popup-Fenster die URL des Bildes und einen beschreibenden Text eingeben und auf OK klicken:
+
+![Image-Beispiel](http://s7.postimg.org/60rak3lrv/Task1024_15.jpg)
+
+# ## Nun zu den OSM-Aufgaben im Katastropengebiet:
 
 ## Schritt 1: Eine Aufgabe finden, deren Bearbeitung im Krisengebiet vom HOT-Team angefordert wurde:
 http://tasks.hotosm.org/
@@ -59,7 +78,7 @@ Falls das nicht der Fall ist, ist der verwendete tms-Eintrag für das Gebiet, da
 
 Das sieht dann derzeit z.B. für Nepal so aus: 
 
-![tsm-Tabelle](http://s29.postimg.org/rjsscot2v/Task_1024_09.jpg)
+![tms-Tabelle](http://s11.postimg.org/7reg9rf37/Task1024_09b.jpg)
 
 Aus der Tabelle kannst du nun die tatsächlich benötigte tsm-Adresse kopieren und wie oben beschrieben in JOSM als neues Hintergrundbild einpflegen.
 
@@ -72,7 +91,7 @@ Auf der rechten Seite der Anweisungen für die Task #1024 siehst du das Gebiet, 
 
 ![Planquadrat01](http://s16.postimg.org/mp46ymxx1/Task1024_10.jpg)
 
-Nun wird der Reiter "Mitmachen" blau und links siehst du die Historie der Personen, die bereits schon an diesem Planquadrat gearbeitet haben. Diese Unteraufgabe der Aufgabe #1024 hat die Nummer #109. Wenn du nun auf den grünen Button "Mit dem Mappen beginnen" klickst, wird das Planquadrat 109 für dich gesperrt. Bitte nach dem Bearbeiten der Aufgabe wieder entsperren, damit auch andere dort mit helfen können. 
+Nun wird der Reiter "Mitmachen" blau und links siehst du die Historie der Personen, die bereits an diesem Planquadrat gearbeitet haben. Diese Unteraufgabe der Aufgabe #1024 hat hier im Beispiel die Nummer #109. Wenn du nun auf den grünen Button "Mit dem Mappen beginnen" klickst, wird das Planquadrat 109 für dich gesperrt. Bitte nach dem Bearbeiten der Aufgabe wieder entsperren, damit auch andere dort mit helfen können. 
  
 ![Untertask109](http://s12.postimg.org/czu6t9o7x/Task1024_11.jpg)
 
