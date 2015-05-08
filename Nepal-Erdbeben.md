@@ -4,38 +4,9 @@ Ich (johnjohndoe) habe mich ein wenig bei [HOT](http://tasks.hotosm.org) nützli
 Leider bin ich zu unerfahren, um mit JOSM zu arbeiten. Ich denke mal, dass einige Arbeiten dort besser funktionieren.  
 Ich habe es geschafft, den Satelliten-Layer für Kathmandu zu laden. Beispielsweise würde ich gerne nur die [spontane Zeltplätze](http://tasks.hotosm.org/project/1008) einblenden, um diese zu kontrollieren und ggf. zu ergänzen. Leider komme ich hier schon nicht weiter.
 
-Deshalb fange ich hier mal mit einer Anleitung an (mit Ergänzungen von Gomobu67):
+Deshalb hier eine Anleitung:
 
-### Vorbemerkung für das Editieren dieses Dokuments (von Gomobu67):
-
- Um hier in das GitHub Dokument Bilder einfügen zu können, muss deren URL bekannt sein. Um eine solche URL zu erzeugen, kann man sein Bild (jpg.) vom PC z.B. auf diese Webseite laden:
-http://s14.postimg.org/7kk7zda0x/Task1024_12.jpg
-
-Dort auf "Neues Bild hochladen" klicken, dann auf "Suche".
-Das sieht dann so aus:
-
-![Postimage](http://s30.postimg.org/4vhc0ifc1/Task1024_16.jpg)
-
-
-Jetzt das Bild auf dem PC auswählen und nach Postimage hoch laden. Dazu auf "Bild speichern" klicken.
-
-http://s29.postimg.org/b6th1dj5j/Task1024_12.jpg
-
-Nun erscheint ganz unten eine Tabelle mit verschiedenen URLs. Dort die URL kopieren, die in dem Feld "Direkter Link" angezeigt wird. 
-
-![URL-Link](http://s9.postimg.org/dbo4olsdr/Task1024_13.jpg)
-
-Dann im Editor von GitHub oben auf den Image Button klicken:
-
-![Beispiel](http://s30.postimg.org/l6q64xpnl/Task1024_14.jpg)
-
-Dann in dem Popup-Fenster die URL des Bildes und einen beschreibenden Text eingeben und auf OK klicken:
-
-![Image-Beispiel](http://s7.postimg.org/60rak3lrv/Task1024_15.jpg)
-
-# ## Nun zu den OSM-Aufgaben im Katastropengebiet:
-
-## Vorbemerkung (von Gomobu67) für das Bearbeiten von OSM-Karten im Katastropengebiet:
+## Vorbemerkung für das Bearbeiten von OSM-Karten im Katastropengebiet:
 
 Um die nachfolgende Beschreibung verstehen zu können, sind Basiskenntnisse im Umgang mit dem JOSM Editor unerlässlich!
 
@@ -95,7 +66,7 @@ Das sieht dann derzeit z.B. für Nepal so aus:
 Aus der Tabelle kannst du nun die tatsächlich benötigte tsm-Adresse kopieren und wie oben beschrieben in JOSM als neues Hintergrundbild einpflegen.
 
 Wegen der Wolken ist ein Teil des Gebiets leider nicht bearbeitbar. 
-Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt (weißer Pfeil). Diesen auf dem Satellitenbild ganz schlecht sichtbaren Pfad könntest du also mit JOSM Mitteln vervollständigen und damit diesen OSM-Kartenabschnitt für Nepal updaten. 
+Wenn du das Satellitenbild heranzoomst, erkennst du z.B. dass sich der in OSM vorhandene grüne Pfad von rechts auf dem Satellitenbild in der Mitte nach oben fortsetzt (weißer Pfeil). Diesen auf dem Satellitenbild ganz schlecht sichtbaren Pfad könntest du also mit JOSM Mitteln vervollständigen und damit diesen OSM-Kartenabschnitt für Nepal aktualisieren. 
 
 ![Pfad](http://s15.postimg.org/xhv7hb9d7/Task1024_17.jpg)
 
