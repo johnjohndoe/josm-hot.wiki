@@ -21,7 +21,7 @@ Jetzt das Bild auf dem PC auswählen und nach Postimage hoch laden. Dazu auf "Bi
 
 http://s29.postimg.org/b6th1dj5j/Task1024_12.jpg
 
-Nun erscheint eine Tabelle mit verschiedenen URLs. Dort die URL kopieren, die in dem Feld "Direkter Link" angezeigt wird. 
+Nun erscheint ganz unten eine Tabelle mit verschiedenen URLs. Dort die URL kopieren, die in dem Feld "Direkter Link" angezeigt wird. 
 
 ![URL-Link](http://s9.postimg.org/dbo4olsdr/Task1024_13.jpg)
 
